@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro de Cuidado y Formación Veterinaria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Montserrat', sans-serif; background-color: #f7f9fb; color: #1a1a1a; }
+    h1, h2, h3 { font-weight: 700; }
+    p { font-weight: 300; line-height: 1.6; }
+    .container { width: 90%; max-width: 1200px; margin: auto; }
+
+    .hero {
+      background: linear-gradient(rgba(15,76,117,0.75), rgba(50,130,184,0.75)), url('https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover; background-position: center; color: white; padding: 120px 20px; text-align: center;
+    }
+
+    .hero h1 { font-size: 2.8rem; margin-bottom: 10px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 25px; }
+
+    .cta { display: inline-block; background: #00c853; color: white; padding: 14px 28px; border-radius: 30px; text-decoration: none; font-weight: 700; }
+
+    section { padding: 60px 0; }
+    .section-title { text-align: center; margin-bottom: 40px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+
+    .card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+    .card img { width: 100%; height: 180px; object-fit: cover; }
+    .vip img { object-position: center 30%; }
+    .card-content { padding: 20px; }
+
+    .badge { padding: 6px 12px; border-radius: 20px; font-size: 0.8rem; }
+    .green { background: #d4edda; color: #155724; }
+    .yellow { background: #fff3cd; color: #856404; }
+    .red { background: #f8d7da; color: #721c24; }
+
+    .vip { border: 2px solid #3282b8; }
+    .vip-time { font-weight: 700; color: #0f4c75; margin-top: 10px; }
+
+    .modules { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .module { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+    .module img { width: 100%; height: 140px; object-fit: cover; }
+    .module-content { padding: 15px; }
+
+    .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .testimonial { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+
+    .whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; padding: 15px 18px; border-radius: 50px; text-decoration: none; font-weight: 700; }
+
+    footer { background: #0f4c75; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="container">
+      <h1>Tu mascota no puede esperar.</h1>
+      <p>Evaluación en 10 minutos + formación veterinaria de alto nivel.</p>
+      <a href="#" class="cta">Descubre su estado ahora</a>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="section-title"><h2>Academia Veterinaria</h2>
+      <p>Formación técnica diseñada para prepararte para la práctica clínica real desde el día uno.</p></div>
+
+      <div class="modules">
+
+        <div class="module">
+          <img src="https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=800&q=80">
+          <div class="module-content">
+            <h3>Módulo 1: Fundamentos y Bienestar Animal</h3>
+            <p><strong>Ética y Bienestar:</strong> Manejo Fear Free (libre de miedo).</p>
+            <p><strong>Anatomía Aplicada:</strong> Identificación de estructuras clave.</p>
+            <p><strong>Fisiología Básica:</strong> Constantes vitales y normalidad.</p>
+          </div>
+        </div>
+
+        <div class="module">
+          <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=800&q=80">
+          <div class="module-content">
+            <h3>Módulo 2: Clínica y Procedimientos</h3>
+            <p><strong>Triaje:</strong> Clasificación de urgencias.</p>
+            <p><strong>Sueroterapia:</strong> Venopunción y vías.</p>
+            <p><strong>Farmacología:</strong> Dosificación y administración.</p>
+          </div>
+        </div>
+
+        <div class="module">
+          <img src="https://images.unsplash.com/photo-1581091215367-59ab6b0c0a4b?auto=format&fit=crop&w=800&q=80">
+          <div class="module-content">
+            <h3>Módulo 3: Diagnóstico</h3>
+            <p><strong>Radiología:</strong> Posicionamiento y bioseguridad.</p>
+            <p><strong>Laboratorio:</strong> Sangre, orina y citologías.</p>
+            <p><strong>Ecografía:</strong> Preparación del paciente.</p>
+          </div>
+        </div>
+
+        <div class="module">
+          <img src="https://images.unsplash.com/photo-1551887373-7d3a0f3b1b1e?auto=format&fit=crop&w=800&q=80">
+          <div class="module-content">
+            <h3>Módulo 4: Anestesia y Cirugía</h3>
+            <p><strong>Pre-quirúrgico:</strong> Preparación completa.</p>
+            <p><strong>Monitoreo:</strong> Uso de equipo clínico.</p>
+            <p><strong>Instrumentación:</strong> Esterilización y manejo.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="highlight">
+        <h3>Material de Apoyo Profesional</h3>
+        <p><strong>SOP:</strong> Procedimientos paso a paso para clínica real.</p>
+        <p><strong>Guía de Emergencias:</strong> Reconocimiento visual rápido.</p>
+        <p><strong>Manual del Estudiante:</strong> Bitácoras y práctica clínica.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-title"><h2>Lo que dicen nuestros clientes</h2></div>
+
+      <div class="testimonials">
+        <div class="testimonial"><p>"Detectaron un problema que no había visto."</p></div>
+        <div class="testimonial"><p>"Servicio rápido y profesional."</p></div>
+        <div class="testimonial"><p>"Ahora entiendo mejor la salud de mi mascota."</p></div>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/50259907056" class="whatsapp">WhatsApp</a>
+
+  <footer>
+    <p>Desarrollado por el Dr. Héctor Aguilar · Médico Veterinario Experto</p>
+  </footer>
+
+</body>
+</html>
